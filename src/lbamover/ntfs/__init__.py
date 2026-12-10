@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """NTFS 结构解析：从裸卷里读出「文件 → 簇区间」的映射。
 
 存在的唯一理由：**没有文件表就没有可整理的单元**。引擎的规划器要的是

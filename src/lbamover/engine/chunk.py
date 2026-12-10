@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """分块：把「一次搬迁」切成流水线的原子单元。
 
 分块规则只有一条，但必须严格遵守：

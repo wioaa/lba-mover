@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """主窗口：信息架构的落地。
 
 布局按「决策顺序」而不是「技术分层」组织：

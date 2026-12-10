@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """任务调度：并发、限速、重试汇聚、断点落盘。
 
 调度器只做四件事，每件事都必须有明确的上限或终态：

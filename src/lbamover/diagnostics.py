@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """失败诊断：把"出错了"变成一段能直接贴给 AI 或贴进 issue 的文字。
 
 这个模块是为一个具体场景写的：**用户只能靠描述现象求助**。

@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """目标区预占：占位文件的调度逻辑。
 
 只测**调度**，不测 Win32 原语 —— 后者需要管理员权限与真实 NTFS 卷，本机

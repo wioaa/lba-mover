@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """底部操作栏。
 
 按钮可用性**只由状态机驱动**（一个 ``sync_state``），不允许任何一个面板

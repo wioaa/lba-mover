@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """展示层格式化。所有"给人看的数字"都从这里出。
 
 统一的好处不只是好看：**同一份数据在不同控件上说法一致**。旧版进度栏写

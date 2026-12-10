@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """FILE 记录与属性解析。
 
 三处最容易写错、写错又不报错的地方，这里逐条守住：

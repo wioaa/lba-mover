@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """整理策略与规划器：把「碎片报告」变成「一串可执行的文件搬迁」。
 
 **两个正交的维度**——这是 2.0.0I 的核心改动：

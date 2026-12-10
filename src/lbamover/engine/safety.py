@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """保护层：决定"哪些东西不许动"，以及"动了之后还有没有余地"。
 
 这层的存在不是因为"实现不了"，而是因为**搬错一个文件 = 用户丢数据**。

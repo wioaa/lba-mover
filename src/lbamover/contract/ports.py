@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """契约层端口（Protocol）。
 
 端口是引擎对**外部世界**的全部假设。把这些假设写成 Protocol 而不是

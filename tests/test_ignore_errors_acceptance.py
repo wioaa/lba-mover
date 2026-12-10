@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """「忽略错误运行」的独立验收。
 
 这份文件**不重跑**别人的用例，而是自己编排失败序列去证伪开关的承诺：

@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """运行控制：取消、暂停、可中断等待。
 
 为什么不用 ``threading.Event`` 直接暴露给调用方：暂停与取消的**语义**

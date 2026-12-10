@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """内存缓存引擎：固定块池中转，按块回写。
 
 这组用例守五件事：

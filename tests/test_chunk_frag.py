@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """分块与碎片分析。
 
 ``slice_move_op`` 的目标地址连续性是这个文件里最重要的一条断言：一个

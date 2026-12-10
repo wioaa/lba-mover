@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """拆解未提权扫描的单文件成本：打开 / 分配缓冲 / 查询 各占多少。
 
     python scripts/bench_query.py R:

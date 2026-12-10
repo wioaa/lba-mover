@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """目录服务的选择逻辑，以及"受限报告不许执行"这条闸门。
 
 选择逻辑值得单独测：它同时决定"能不能扫"和"扫出来的东西能不能用来改"。

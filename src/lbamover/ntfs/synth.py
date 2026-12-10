@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """合成一个结构合法的 NTFS 镜像，用于测试与演练。
 
 为什么需要它：解析器写完之后，能不能对着**真实 NTFS 结构**跑通，是两件

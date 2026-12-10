@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """失败诊断信息。
 
 这一组用例守的是一件很具体的事：**用户能不能把问题说清楚**。

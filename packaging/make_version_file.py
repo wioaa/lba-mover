@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """生成 exe 的版本资源（VSVersionInfo）。
 
 Windows 的"属性 → 详细信息"面板读的就是这份资源。没有它，exe 显示的是
@@ -44,7 +47,7 @@ VSVersionInfo(
          StringStruct('FileDescription', 'LBAMover — LBA 块级流式整理'),
          StringStruct('FileVersion', '{v4}'),
          StringStruct('InternalName', 'LBAMover'),
-         StringStruct('LegalCopyright', ''),
+         StringStruct('LegalCopyright', 'Copyright (C) 2026 wioaa. GPL-3.0-or-later'),
          StringStruct('OriginalFilename', 'LBAMover.exe'),
          StringStruct('ProductName', 'LBAMover'),
          StringStruct('ProductVersion', '{display}')])

@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """分配器的随机对拍。
 
 ``IntervalSet.subtract`` 与 ``FreeSpaceMap.allocate`` 是**数据安全**的核心：

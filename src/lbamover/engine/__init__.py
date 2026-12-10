@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """引擎包。
 
 对外只暴露三件东西：门面（:class:`EngineCore` / :class:`EngineService`）、

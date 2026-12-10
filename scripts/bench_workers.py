@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """测并发度对「逐文件查簇映射」的加速比。
 
     python scripts/bench_workers.py "C:\\Windows\\System32" --workers 1,2,4,8,12

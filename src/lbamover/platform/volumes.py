@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """卷枚举：把「本机有哪些可整理的卷」变成 :class:`VolumeInfo` 列表。
 
 只做**只读**探测：``GetVolumeInformation`` / ``GetDiskFreeSpaceEx`` 都不

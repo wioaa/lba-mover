@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """保护层：哪些文件不许动、搬完还剩多少空间。
 
 这层的每一条规则都对应一种"搬错了就出事"的具体情形，因此用例按情形写，

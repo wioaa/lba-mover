@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """进度与速率。
 
 速率用**滑动窗口**而不是「总量 / 总耗时」。两者在长时间任务上差别很大：

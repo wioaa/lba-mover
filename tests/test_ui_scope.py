@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """手动选择文件（整理范围）的 UI 行为。
 
 三件事必须成立，否则"只整理我选的这几个文件"就是空话：

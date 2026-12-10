@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """块设备层的契约。
 
 ``read_blocks`` 必须"要么给满，要么抛错"，这条契约是整个引擎正确性的

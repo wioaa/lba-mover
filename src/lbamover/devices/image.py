@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """镜像文件设备：把普通文件当成一块磁盘来读写。
 
 用途：在没有管理员权限的机器上做端到端验证、在 CI 里跑完整流水线、

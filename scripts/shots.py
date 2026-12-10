@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """生成界面截图，用于人工评审与视觉回归。
 
 用途：改 UI 前后各跑一次，肉眼比对布局有没有塌。不是自动化断言，因此

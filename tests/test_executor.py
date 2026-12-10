@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """真机执行器：布局复核、分块搬簇、回读校验、取消。
 
 用一个**会真正改变映射**的假后端来测，而不是断言"某个函数被调了几次"：

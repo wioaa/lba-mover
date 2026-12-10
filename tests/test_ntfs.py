@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """NTFS 解析层：引导扇区、runlist、FILE 记录、文件表扫描。
 
 这些用例全部跑在 ``ntfs.synth`` 造的**结构合法镜像**上，不碰真盘——

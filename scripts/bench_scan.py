@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """扫描路径的计时台：分别给 MFT 与目录遍历两条路计时。
 
     python scripts/bench_scan.py R:

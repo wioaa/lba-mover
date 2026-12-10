@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """内存缓存搬运：数据经由一个**预分配的固定块池**中转，按块回写。
 
 **这是第三套独立引擎**，与 ``NATIVE``（盘内搬簇 / 逐块直写）和 ``CACHED``

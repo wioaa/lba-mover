@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """Windows 真机后端：原始卷块读写 + NTFS 簇级搬迁原语。
 
 ===========================================================================

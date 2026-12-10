@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """PyInstaller 入口：命令行。
 
 与 GUI 入口唯一的差别是打包成**控制台**程序（``console=True``），

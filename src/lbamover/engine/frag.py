@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """碎片检测：从「文件 → LBA 区间」计算出可决策的指标。
 
 这里刻意把**指标定义**和**可视化分桶**分开：

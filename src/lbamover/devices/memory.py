@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """内存块设备：用于测试、冒烟验证与「干跑」演示。
 
 它刻意带**故障注入**能力。没有可注入故障的设备，重试策略、短读补齐、

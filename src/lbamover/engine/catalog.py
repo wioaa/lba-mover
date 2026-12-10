@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """文件目录服务：告诉引擎「卷上有哪些文件、各占哪些 LBA」。
 
 三种实现，按场景选：

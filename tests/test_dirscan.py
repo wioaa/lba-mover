@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """未提权扫描路径（目录遍历 + 逐文件簇映射）。
 
 这条路径的价值只有一个：**没有管理员权限时也能扫出真实分布**。

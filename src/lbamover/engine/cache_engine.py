@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """跨盘缓存搬运：把数据先顺序落到工作盘，再顺序写回目标。
 
 **这是一个独立引擎，不与 ``executor.NtfsMoveExecutor`` 共享任何执行代码。**

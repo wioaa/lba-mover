@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """testflow —— 通用测试流水线（单文件、零第三方依赖、跨项目复用）。
 
 ## 它解决什么问题

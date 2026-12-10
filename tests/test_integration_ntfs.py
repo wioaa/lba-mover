@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """端到端：真机 NTFS 结构 → MFT 解析 → 碎片报告 → 规划 → 保护过滤。
 
 这条链路是"能不能用"的分水岭：解析器单独能过，不代表引擎吃进去还能出正确

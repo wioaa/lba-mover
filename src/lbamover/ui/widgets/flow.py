@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """流式布局：子控件按可用宽度自动换行。
 
 这是"响应式"在 Qt 里的落地方式。Qt 没有 flexbox，``QHBoxLayout`` 只会

@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """进度卡：一眼看到「到哪了 / 多快 / 还要多久 / 有没有出错」。
 
 排版按视觉权重排：百分比最大，进度条第二，速率与 ETA 并排，异常计数在

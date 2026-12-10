@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """跨盘缓存引擎：读源 → 顺序写缓存 → 顺序读缓存 → 写目标。
 
 这组用例守四件事：

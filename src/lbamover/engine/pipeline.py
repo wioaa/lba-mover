@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """分块流式流水线：单次搬迁的读/写重叠执行。
 
 结构（一个 op 一条流水线）::

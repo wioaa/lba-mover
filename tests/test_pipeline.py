@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """流水线：数据完整性、短读、重试、取消、内存上界。
 
 这里每个用例都对应一类真实事故：

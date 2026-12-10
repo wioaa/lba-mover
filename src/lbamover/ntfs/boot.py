@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """NTFS 引导扇区（BPB + NTFS 扩展字段）。
 
 这是打开一个 NTFS 卷后第一件要读的东西：不知道簇大小就不知道 LCN 的

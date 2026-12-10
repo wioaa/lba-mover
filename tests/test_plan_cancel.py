@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """规划阶段的可中断性。
 
 **缺陷原样**（2.0.0I 及之前）：真实卷上点「扫描 / 预演」之后，规划要跑几十秒；

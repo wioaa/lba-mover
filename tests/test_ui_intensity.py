@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """强度档位的界面行为。
 
 除了"点了能选上"，这里守三件在真机上会变成事故的事：

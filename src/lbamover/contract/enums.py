@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """契约层枚举。全部用 ``str`` 派生的枚举，便于跨线程 / 跨进程 / 落盘序列化。"""
 
 from __future__ import annotations

@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """目标卷选择。
 
 信息优先级按"用户做决定需要什么"排：盘符 → 容量占用 → 文件系统 → 风险。

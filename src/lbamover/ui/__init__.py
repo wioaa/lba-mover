@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """UI 包。依赖 PySide6；引擎核心不依赖本包。"""
 
 from __future__ import annotations

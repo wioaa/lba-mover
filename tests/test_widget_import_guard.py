@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """widget 层「不许 import engine」的静态守卫。
 
 ``ui/widgets/__init__.py`` 的文档里写着这条约定，但**约定没有守卫就只是注释**：

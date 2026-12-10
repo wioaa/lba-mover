@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """速率曲线：最近 90 秒的吞吐走势。
 
 为什么单独画一条曲线而不是只看数字：整理大卷时"速率掉到 0"是最重要的

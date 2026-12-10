@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """应用启动：QApplication + 主题 + 主窗口。
 
 启动参数的取舍：只有 ``--demo`` 一个开关会改变行为，其余都是展示性参数。

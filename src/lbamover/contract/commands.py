@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """UI → 引擎的命令。
 
 命令走**单生产者队列**：所有改造引擎状态的入口（按钮、快捷键、CLI）

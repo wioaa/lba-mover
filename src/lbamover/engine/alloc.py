@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """自由空间管理与目标区分配。
 
 这里的核心不变量比"能不能塞进去"更重要：

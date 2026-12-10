@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """断点、调度器、进度计量。
 
 断点这块最容易"看起来对但实际没用"：文件写进去了、能读出来、hash 也对，

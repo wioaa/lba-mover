@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """目标区预占：搬之前先把目标区用占位文件扣住。
 
 ## 它防的是什么

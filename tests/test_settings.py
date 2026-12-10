@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """配置持久化：写在哪、什么时候写、坏了怎么办。
 
 这组用例守四件事，每条都对应一个真实的失败模式：

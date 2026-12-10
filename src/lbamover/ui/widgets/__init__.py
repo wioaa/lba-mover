@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """widgets 子包：全部是"只画不管业务"的展示控件。
 
 约定：**任何 widget 都不 import engine**。它们只接收契约层的数据类，

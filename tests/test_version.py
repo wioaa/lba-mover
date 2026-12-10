@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """版本号一致性。
 
 版本号散落在三处（pyproject 的 version / [tool.lbamover].revision、

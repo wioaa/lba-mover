@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """断点：让「跑到 80% 断电」不再是灾难。
 
 设计取舍说明清楚，因为这里最容易想当然：

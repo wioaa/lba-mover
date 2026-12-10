@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """设备抽象与工厂。
 
 核心契约只有一条，但它决定了整个引擎的正确性：

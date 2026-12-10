@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """引擎 ⇄ UI 桥。
 
 这是两侧唯一的接触点，也是**唯一**允许出现 ``QObject`` 的地方（引擎侧

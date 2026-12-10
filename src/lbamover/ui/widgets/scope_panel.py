@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """整理范围：整卷 / 手动选择文件。
 
 为什么把它单独做一张卡，而不是塞进策略里

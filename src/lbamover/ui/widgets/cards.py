@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """通用容器：卡片、指标块、分隔线、徽标。
 
 这些是"信息架构"的砖块。把它们抽出来是为了保证**同一类信息在任何页面

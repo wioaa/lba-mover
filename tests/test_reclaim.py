@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """「可用空间整理」（Strategy.RECLAIM）。
 
 这一档和其它策略的判据根本不同：它不是"尽量整理得好一点"，而是**一个承诺** ——

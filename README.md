@@ -183,4 +183,17 @@ python scripts/shots.py         # 界面截图（视觉评审）
 
 ## 许可
 
-仓库未附带 `LICENSE` 文件，也未在 `pyproject.toml` 里声明许可证；该仓库已归档，仅作历史留存。要复用其中代码，请先联系作者。
+本项目以 **GPL-3.0-or-later** 授权，全文见 [`LICENSE`](LICENSE)。
+
+发行包（`dist/LBAMover/` 与 `LBAMover-*-win64.zip`）把第三方组件的许可证与声明
+一并放在包根目录：`LICENSE`、`THIRD_PARTY_NOTICES.md`、`licenses/`。
+
+- **PySide6 / Qt 6（LGPL-3.0）**：Qt 动态链接、随包提供，你可以用自己编译的
+  同版本 Qt 6 DLL 替换 `_internal/PySide6/` 下的文件。
+- CPython 为 PSF-2.0，OpenSSL 3.5.7 为 Apache-2.0，PyInstaller 引导程序为
+  GPL-2.0-or-later + 启动器例外，MSVC 运行库适用微软可再发行条款。
+
+组件版本、替代方式与源码地址见 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)。
+
+> 历史说明：2.0.0N 及更早的提交没有附带任何许可证文件（等同于保留所有权利），
+> 对应的旧 tag 已从远端删除；自本提交（2.0.0O）起为 GPL-3.0-or-later。

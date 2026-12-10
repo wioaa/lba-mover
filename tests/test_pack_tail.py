@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """尾部压实（`Strategy.PACK_TAIL`）：把卷尾数据紧贴末尾重排。
 
 这个策略的正确性判据只有一条：**压完之后，数据区紧贴卷尾，它前面是连续空闲**。

@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """冒烟验证：一次跑完「引擎 → 数据一致性 → UI 装配 → UI 驱动执行」。
 
 为什么要有独立冒烟脚本而不是只跑 pytest：

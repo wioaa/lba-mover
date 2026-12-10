@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """半锁定（簇区间共享锁）：范围计算、与执行流程的衔接、异常释放。
 
 锁这件事最容易"看起来接上了、其实没接"：调用了 lock 却没在 finally 里

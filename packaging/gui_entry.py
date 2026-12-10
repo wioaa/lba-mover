@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """PyInstaller 入口：图形界面。
 
 单独一个入口文件（而不是直接指向 ``lbamover/cli.py``）是为了让 spec 里

@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 r"""未提权时的扫描路径：目录遍历 + 逐文件 ``FSCTL_GET_RETRIEVAL_POINTERS``。
 
 为什么需要这条路径

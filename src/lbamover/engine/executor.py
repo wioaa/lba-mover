@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """执行器：把「计划里的一个 op」真正落到卷上。
 
 两条路径，语义完全不同，不能混用：

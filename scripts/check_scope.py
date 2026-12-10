@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """手动选择文件链路的临时验证：扫描 → 选文件 → 重新预演 → 只搬选中的。
 
     python scripts/check_scope.py

@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """重试策略：指数退避 + 抖动 + 错误分类。
 
 三条规则，每一条都来自具体的失败模式：

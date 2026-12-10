@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """契约层：区间、碎片指标、计划指纹、参数校验。
 
 这些是所有下游模块的地基。地基上的定义一旦模糊，上层怎么测都测不实。

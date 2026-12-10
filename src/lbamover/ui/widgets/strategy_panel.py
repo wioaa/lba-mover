@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """策略选择：**模式**与**强度**是两行，互不干扰。
 
 旧版把两件事绑死在策略里 —— ``COALESCE`` 只能作用于碎片文件，想动全部

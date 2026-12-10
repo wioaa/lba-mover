@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """引擎编排：状态机、事件、规划-执行-校验闭环、断点续做、目录绑定。
 
 这里用真实的内存设备跑完整链路，不 mock。原因：引擎的价值全在"这几块

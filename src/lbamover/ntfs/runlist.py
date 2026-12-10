@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """data run 解码：NTFS 用来表达「这段虚拟簇落在哪些物理簇」的压缩编码。
 
 格式（每个 run）：1 字节头 + 变长长度 + 变长偏移

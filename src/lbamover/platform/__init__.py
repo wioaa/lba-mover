@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """平台层：错误分类、卷枚举、权限提升。
 
 这一层是唯一允许出现 ``ctypes`` / ``win32`` 字样的地方（``devices.win32``

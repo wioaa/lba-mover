@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """错误分类表：把平台错误码翻译成「重试还是放弃」。
 
 这是**唯一**允许决定重试语义的地方。任何在别处写 ``if winerror == 32``

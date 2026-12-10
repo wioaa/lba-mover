@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """权限：检查是否管理员、按需提升特权。
 
 原始卷写入需要 ``SeManageVolumePrivilege``（管理卷）以及管理员令牌本身。

@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """位图 → 自由区间的对拍与计时。
 
     python scripts/check_bitmap.py

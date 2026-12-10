@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """在**真实卷**上核对位图解析：新实现 vs 逐位朴素实现。
 
     python scripts/verify_bitmap_real.py R:

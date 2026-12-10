@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """生成程序图标（多尺寸 .ico）。
 
 为什么要自己画：默认的 PyInstaller 图标是一个通用空白方块，在任务栏和

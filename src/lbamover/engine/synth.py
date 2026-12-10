@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """合成卷：造一个"确定性的、可校验的"碎片场景。
 
 存在的理由：碎片整理的核心风险是**数据被搬错**，而"看起来跑通了"完全

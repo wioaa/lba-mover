@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """碎片分布图：把卷的 LBA 空间画成两条带。
 
 信息编码刻意用**两条独立的带**，而不是"一种颜色编码两件事"：

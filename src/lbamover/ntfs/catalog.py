@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """把 NTFS 元数据组装成引擎能吃的「文件 → 块区间」。
 
 流程：读引导扇区 → 从 $MFT 起始簇读出记录 0 → 拿到 $MFT 自己的 runlist →

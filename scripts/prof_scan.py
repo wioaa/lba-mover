@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """对 MFT 扫描做一次剖析，看时间到底花在哪。
 
     python scripts/prof_scan.py R:

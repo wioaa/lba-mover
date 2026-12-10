@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """整理强度档位：模式决定"往哪搬"，强度决定"动多少文件"。
 
 这组用例守的是 2.0.0I 的解耦本身，而不只是五个分支各跑一遍：

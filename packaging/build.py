@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """一键封包：图标 → 版本资源 → PyInstaller → wheel → zip → 校验和。
 
 为什么要有这个脚本而不是让人记三条命令：封包的每一步都有**顺序依赖**
@@ -93,6 +96,24 @@ def step_pyinstaller() -> None:
             raise SystemExit(f"[build] 缺少产物：{path}")
 
 
+def step_notices() -> None:
+    """把许可证与第三方声明收进发行目录。
+
+    少了任何一个，zip 里的 exe 就是在"无许可证/无 LGPL 通知"的状态下分发：
+    Qt 的 LGPL-3.0 要求随二进制提供许可证全文，GPL 也要求随分发提供 LICENSE。
+    """
+    log("收进许可证与第三方声明")
+    for name in ("LICENSE", "THIRD_PARTY_NOTICES.md"):
+        src = os.path.join(ROOT, name)
+        if not os.path.isfile(src) or os.path.getsize(src) == 0:
+            raise SystemExit(f"[build] 缺少 {name}")
+        shutil.copy2(src, os.path.join(APP_DIR, name))
+    src_licenses = os.path.join(ROOT, "licenses")
+    dst_licenses = os.path.join(APP_DIR, "licenses")
+    shutil.rmtree(dst_licenses, ignore_errors=True)
+    shutil.copytree(src_licenses, dst_licenses)
+
+
 def step_verify() -> None:
     """产物验证：版本号、无头自检、GUI 冒烟。三项都必须过。"""
     log("验证：--version")
@@ -186,6 +207,7 @@ def main(argv: list[str] | None = None) -> int:
     step_icon()
     step_version_file()
     step_pyinstaller()
+    step_notices()
     if not args.skip_verify:
         step_verify()
     else:

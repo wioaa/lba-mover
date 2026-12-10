@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """LBAMover —— LBA 块级流式整理引擎与桌面控制台。
 
 版本号约定（见 pyproject.toml）：三段写在 PEP 440 的 version 里，
@@ -18,7 +21,7 @@ VERSION = "2.0.0"
 
 #: 小版本字母（A/B/C…），空字符串表示基线版本。与 VERSION 分开存放，
 #: 因为 ``2.0.0A`` 不是合法 PEP 440，pip / setuptools 会直接拒绝。
-REVISION = "N"
+REVISION = "O"
 
 #: 对外展示用版本号。
 VERSION_DISPLAY = f"{VERSION}{REVISION}"

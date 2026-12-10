@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """真机启动校验：用**真实** windows 平台跑一次打包好的 GUI exe。
 
 ``build.py`` 里的 ``--smoke`` 走 offscreen 平台，只能证明代码路径不崩。

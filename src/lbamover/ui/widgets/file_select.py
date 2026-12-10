@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """手动选择要整理的文件：表格模型 + 选择对话框。
 
 为什么需要这个模式

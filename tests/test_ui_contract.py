@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """UI 层契约测试。
 
 不测"看起来对不对"，只测三件可断言的事：

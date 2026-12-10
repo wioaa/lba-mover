@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """引擎内部异常。只放引擎自己会抛/会接的类型，不属于契约层。"""
 
 from __future__ import annotations

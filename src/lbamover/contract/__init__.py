@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """契约层：引擎与 UI 之间唯一的共享词汇表。
 
 本包**只依赖标准库**，不允许 import PySide6，也不允许 import engine 的任何

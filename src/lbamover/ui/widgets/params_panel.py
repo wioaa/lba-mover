@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """参数配置。
 
 每个参数旁边都有"为什么调它"。没有解释的可调参数等于给用户一堆开关让

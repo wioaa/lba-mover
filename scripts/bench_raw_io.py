@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 wioaa. 完整条款见 LICENSE。
+
 """裸测：CreateFileW + DeviceIoControl 在多线程下到底能不能并行。
 
     python scripts/bench_raw_io.py "C:\\Windows\\System32" 8000 1,4,8,16
